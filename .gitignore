@@ -48,3 +48,5 @@ claudedocs
 
 # icm 
 .fastembed_cache/
+
+*.json
