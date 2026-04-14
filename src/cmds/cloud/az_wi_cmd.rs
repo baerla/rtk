@@ -101,21 +101,6 @@ fn reduce_person_object(map: &Map<String, Value>) -> Value {
     if let Some(display_name) = map.get("displayName") {
         result.insert("displayName".to_string(), display_name.clone());
     }
-    if let Some(descriptor) = map.get("descriptor") {
-        result.insert("descriptor".to_string(), descriptor.clone());
-    }
-    if let Some(id) = map.get("id") {
-        result.insert("id".to_string(), id.clone());
-    }
-    if let Some(image_url) = map.get("imageUrl") {
-        result.insert("imageUrl".to_string(), image_url.clone());
-    }
-    if let Some(unique_name) = map.get("uniqueName") {
-        result.insert("uniqueName".to_string(), unique_name.clone());
-    }
-    if let Some(url) = map.get("url") {
-        result.insert("url".to_string(), url.clone());
-    }
 
     Value::Object(result)
 }
@@ -221,11 +206,11 @@ mod tests {
         let reduced_obj = reduced.as_object().unwrap();
 
         assert!(reduced_obj.contains_key("displayName"));
-        assert!(reduced_obj.contains_key("descriptor"));
-        assert!(reduced_obj.contains_key("id"));
-        assert!(reduced_obj.contains_key("imageUrl"));
-        assert!(reduced_obj.contains_key("uniqueName"));
-        assert!(reduced_obj.contains_key("url"));
+        assert!(!reduced_obj.contains_key("descriptor"));
+        assert!(!reduced_obj.contains_key("id"));
+        assert!(!reduced_obj.contains_key("imageUrl"));
+        assert!(!reduced_obj.contains_key("uniqueName"));
+        assert!(!reduced_obj.contains_key("url"));
         assert!(!reduced_obj.contains_key("_links"));
     }
 
