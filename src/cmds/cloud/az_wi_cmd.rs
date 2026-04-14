@@ -36,13 +36,17 @@ pub fn filter_azure_devops_workitem(json_str: &str) -> Result<String> {
         .context("Failed to serialize reduced JSON")
 }
 
+fn strip_key_prefix(key: &str) -> String {
+    key.rsplit('.').next().unwrap_or(key).to_string()
+}
+
 fn process_fields(fields: &Map<String, Value>) -> Map<String, Value> {
     let mut result = Map::new();
 
     for (key, value) in fields {
         let reduced = reduce_value(value);
         if !reduced.is_null() {
-            result.insert(key.clone(), reduced);
+            result.insert(strip_key_prefix(key), reduced);
         }
     }
 
@@ -68,7 +72,7 @@ fn reduce_value(value: &Value) -> Value {
                     .filter_map(|(k, v)| {
                         let reduced = reduce_value(v);
                         if !reduced.is_null() {
-                            Some((k.clone(), reduced))
+                            Some((strip_key_prefix(k), reduced))
                         } else {
                             None
                         }
@@ -132,7 +136,7 @@ fn reduce_attributes_object(map: &Map<String, Value>) -> Value {
     // Keep all fields except isLocked
     for (key, value) in map {
         if key != "isLocked" {
-            result.insert(key.clone(), value.clone());
+            result.insert(strip_key_prefix(key), value.clone());
         }
     }
 
@@ -155,10 +159,10 @@ fn process_relations(relations: &Value) -> Value {
                                     let reduced_attrs = reduce_attributes_object(attrs);
                                     reduced_map.insert("attributes".to_string(), reduced_attrs);
                                 } else {
-                                    reduced_map.insert(key.clone(), value.clone());
+                                    reduced_map.insert(strip_key_prefix(key), value.clone());
                                 }
                             } else {
-                                reduced_map.insert(key.clone(), value.clone());
+                                reduced_map.insert(strip_key_prefix(key), value.clone());
                             }
                         }
 
@@ -238,6 +242,34 @@ mod tests {
         assert!(!reduced_obj.contains_key("isLocked"));
         assert!(reduced_obj.contains_key("name"));
         assert!(reduced_obj.contains_key("comment"));
+    }
+
+    #[test]
+    fn test_strip_key_prefix() {
+        assert_eq!(strip_key_prefix("Custom.10start"), "10start");
+        assert_eq!(
+            strip_key_prefix("Microsoft.VSTS.Common.ActivatedDate"),
+            "ActivatedDate"
+        );
+        assert_eq!(strip_key_prefix("plain"), "plain");
+    }
+
+    #[test]
+    fn test_filter_strips_dotted_field_keys() {
+        let input = r#"{
+            "id": 123,
+            "fields": {
+                "Custom.10start": "x",
+                "Microsoft.VSTS.Common.ActivatedDate": "2024-01-01"
+            }
+        }"#;
+
+        let result = filter_azure_devops_workitem(input).unwrap();
+
+        assert!(result.contains("\"10start\""));
+        assert!(result.contains("\"ActivatedDate\""));
+        assert!(!result.contains("\"Custom.10start\""));
+        assert!(!result.contains("\"Microsoft.VSTS.Common.ActivatedDate\""));
     }
 }
 
