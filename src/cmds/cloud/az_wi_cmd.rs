@@ -1,7 +1,13 @@
 //! Filters Azure DevOps work item JSON to a reduced format.
 
 use anyhow::{Context, Result};
+use lazy_static::lazy_static;
+use regex::Regex;
 use serde_json::{Map, Value};
+
+lazy_static! {
+    static ref HTML_TAG_RE: Regex = Regex::new(r"<[^>]+>").unwrap();
+}
 
 /// Filter Azure DevOps work item JSON to a reduced format
 pub fn filter_azure_devops_workitem(json_str: &str) -> Result<String> {
@@ -40,13 +46,29 @@ fn strip_key_prefix(key: &str) -> String {
     key.rsplit('.').next().unwrap_or(key).to_string()
 }
 
+fn should_strip_html_for_field(key: &str) -> bool {
+    matches!(key, "Description" | "Resolution" | "AcceptanceCriteria")
+}
+
+fn strip_html_tags(input: &str) -> String {
+    HTML_TAG_RE.replace_all(input, "").trim().to_string()
+}
+
 fn process_fields(fields: &Map<String, Value>) -> Map<String, Value> {
     let mut result = Map::new();
 
     for (key, value) in fields {
-        let reduced = reduce_value(value);
+        let normalized_key = strip_key_prefix(key);
+        let mut reduced = reduce_value(value);
+
+        if should_strip_html_for_field(&normalized_key) {
+            if let Value::String(text) = &reduced {
+                reduced = Value::String(strip_html_tags(text));
+            }
+        }
+
         if !reduced.is_null() {
-            result.insert(strip_key_prefix(key), reduced);
+            result.insert(normalized_key, reduced);
         }
     }
 
@@ -255,6 +277,26 @@ mod tests {
         assert!(result.contains("\"ActivatedDate\""));
         assert!(!result.contains("\"Custom.10start\""));
         assert!(!result.contains("\"Microsoft.VSTS.Common.ActivatedDate\""));
+    }
+
+    #[test]
+    fn test_filter_strips_html_from_target_fields() {
+        let input = r#"{
+            "id": 1,
+            "fields": {
+                "System.Description": "<div><b>Setup KeyCloak</b></div><ul><li>Item</li></ul>",
+                "Microsoft.VSTS.Common.Resolution": "<p>Resolved</p>",
+                "Custom.AcceptanceCriteria": "<div>Must pass tests</div>",
+                "Custom.Notes": "<div>Keep tags in non-target field</div>"
+            }
+        }"#;
+
+        let result = filter_azure_devops_workitem(input).unwrap();
+
+        assert!(result.contains("\"Description\": \"Setup KeyCloakItem\""));
+        assert!(result.contains("\"Resolution\": \"Resolved\""));
+        assert!(result.contains("\"AcceptanceCriteria\": \"Must pass tests\""));
+        assert!(result.contains("\"Notes\": \"<div>Keep tags in non-target field</div>\""));
     }
 }
 
