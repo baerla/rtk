@@ -300,6 +300,7 @@ const RUST_HANDLED_COMMANDS: &[&str] = &[
     "npm",
     "npx",
     "curl",
+    "az-wi",
     "discover",
     "ruff",
     "pytest",

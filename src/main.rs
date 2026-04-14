@@ -7,7 +7,7 @@ mod learn;
 mod parser;
 
 // Re-export command modules for routing
-use cmds::cloud::{aws_cmd, container, curl_cmd, psql_cmd, wget_cmd};
+use cmds::cloud::{aws_cmd, az_wi_cmd, container, curl_cmd, psql_cmd, wget_cmd};
 use cmds::dotnet::{binlog, dotnet_cmd, dotnet_format_report, dotnet_trx};
 use cmds::git::{diff_cmd, gh_cmd, git, gt_cmd};
 use cmds::go::{go_cmd, golangci_cmd};
@@ -172,6 +172,9 @@ enum Commands {
         #[arg(trailing_var_arg = true, allow_hyphen_values = true)]
         args: Vec<String>,
     },
+
+    /// Azure DevOps work item JSON to reduced format
+    AzWi,
 
     /// PostgreSQL client with compact output (strip borders, compress tables)
     #[command(disable_help_flag = true)]
@@ -1884,6 +1887,10 @@ fn run_cli() -> Result<i32> {
         Commands::Npm { args } => npm_cmd::run(&args, cli.verbose, cli.skip_env)?,
 
         Commands::Curl { args } => curl_cmd::run(&args, cli.verbose)?,
+
+        Commands::AzWi => {
+            az_wi_cmd::run_stdin(cli.verbose)?
+        }
 
         Commands::Discover {
             project,

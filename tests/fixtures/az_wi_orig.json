@@ -1,0 +1,192 @@
+{
+  "fields": {
+    "Custom.10start": "2026-02-26T12:31:31.977Z",
+    "Custom.20start": "2026-03-02T13:17:51.193Z",
+    "Custom.40start": "2026-02-11T15:07:10.503Z",
+    "Custom.50start": "2026-04-14T06:32:56.667Z",
+    "Custom.70start": "2026-03-06T08:57:03.03Z",
+    "Custom.ProcessState": "90 - Done",
+    "Custom.ResponsiblePerson": {
+      "_links": {
+        "avatar": {
+          "href": "https://dev.azure.com/dc-ag/_apis/GraphProfile/MemberAvatars/aad.Mzk4ZjRkYjgtN2JkOS03MTg2LWJhZTktYThiZGYxYjBmYzg4"
+        }
+      },
+      "descriptor": "aad.Mzk4ZjRkYjgtN2JkOS03MTg2LWJhZTktYThiZGYxYjBmYzg4",
+      "displayName": "David Stöpel",
+      "id": "398f4db8-7bd9-6186-bae9-a8bdf1b0fc88",
+      "imageUrl": "https://dev.azure.com/dc-ag/_apis/GraphProfile/MemberAvatars/aad.Mzk4ZjRkYjgtN2JkOS03MTg2LWJhZTktYThiZGYxYjBmYzg4",
+      "uniqueName": "ds@dc.ag",
+      "url": "https://spsprodweu4.vssps.visualstudio.com/A8dbbf243-5c30-4e77-a1cd-90e362f853bd/_apis/Identities/398f4db8-7bd9-6186-bae9-a8bdf1b0fc88"
+    },
+    "Custom.Testprotokollerforderlich": false,
+    "Custom.Testprotokollerstellt": false,
+    "Microsoft.VSTS.Common.AcceptanceCriteria": "<div><br> </div> ",
+    "Microsoft.VSTS.Common.ActivatedBy": {
+      "_links": {
+        "avatar": {
+          "href": "https://dev.azure.com/dc-ag/_apis/GraphProfile/MemberAvatars/aad.MTBlMjZlNDQtMTFiYi03ZDhiLWE1M2QtMTBhNWUzZDFhNTEw"
+        }
+      },
+      "descriptor": "aad.MTBlMjZlNDQtMTFiYi03ZDhiLWE1M2QtMTBhNWUzZDFhNTEw",
+      "displayName": "Bernhard Scholz",
+      "id": "10e26e44-11bb-6d8b-a53d-10a5e3d1a510",
+      "imageUrl": "https://dev.azure.com/dc-ag/_apis/GraphProfile/MemberAvatars/aad.MTBlMjZlNDQtMTFiYi03ZDhiLWE1M2QtMTBhNWUzZDFhNTEw",
+      "uniqueName": "bs@dc.ag",
+      "url": "https://spsprodweu4.vssps.visualstudio.com/A8dbbf243-5c30-4e77-a1cd-90e362f853bd/_apis/Identities/10e26e44-11bb-6d8b-a53d-10a5e3d1a510"
+    },
+    "Microsoft.VSTS.Common.ActivatedDate": "2026-03-06T09:51:32.32Z",
+    "Microsoft.VSTS.Common.BacklogPriority": 1995.0,
+    "Microsoft.VSTS.Common.ClosedBy": {
+      "_links": {
+        "avatar": {
+          "href": "https://dev.azure.com/dc-ag/_apis/GraphProfile/MemberAvatars/aad.ZGQ3MzMzYmMtNGEyYi03YTdlLWI0NjAtZjAyNTAyMzkyYmE5"
+        }
+      },
+      "descriptor": "aad.ZGQ3MzMzYmMtNGEyYi03YTdlLWI0NjAtZjAyNTAyMzkyYmE5",
+      "displayName": "Florian Stutz (JAKO)",
+      "id": "3a62c894-5029-44a5-bd8e-b8f07764e70a",
+      "imageUrl": "https://dev.azure.com/dc-ag/_apis/GraphProfile/MemberAvatars/aad.ZGQ3MzMzYmMtNGEyYi03YTdlLWI0NjAtZjAyNTAyMzkyYmE5",
+      "uniqueName": "florian.stutz@jako.de",
+      "url": "https://spsprodweu4.vssps.visualstudio.com/A8dbbf243-5c30-4e77-a1cd-90e362f853bd/_apis/Identities/3a62c894-5029-44a5-bd8e-b8f07764e70a"
+    },
+    "Microsoft.VSTS.Common.ClosedDate": "2026-04-14T06:49:52.23Z",
+    "Microsoft.VSTS.Common.Priority": 2,
+    "Microsoft.VSTS.Common.Resolution": "<div><ul><li><a href=\"https://jako-ctc.dc-test.de/de-de/team/komm_mit/\">https://jako-ctc.dc-test.de/de-de/team/komm_mit/</a> </li><li><a href=\"https://team.jako.com/de-de/team/komm_mit/\">https://team.jako.com/de-de/team/komm_mit/</a><br> </li> </ul> </div>",
+    "Microsoft.VSTS.Common.StateChangeDate": "2026-04-14T06:49:52.23Z",
+    "Microsoft.VSTS.Common.ValueArea": "Business",
+    "Microsoft.VSTS.Scheduling.CompletedWork": 1.92,
+    "Microsoft.VSTS.Scheduling.Effort": 1.0,
+    "Microsoft.VSTS.Scheduling.OriginalEstimate": 1.0,
+    "Microsoft.VSTS.Scheduling.RemainingWork": 0.58,
+    "System.AreaId": 348,
+    "System.AreaLevel1": "JAKO",
+    "System.AreaPath": "JAKO",
+    "System.AssignedTo": {
+      "_links": {
+        "avatar": {
+          "href": "https://dev.azure.com/dc-ag/_apis/GraphProfile/MemberAvatars/aad.ZGQ3MzMzYmMtNGEyYi03YTdlLWI0NjAtZjAyNTAyMzkyYmE5"
+        }
+      },
+      "descriptor": "aad.ZGQ3MzMzYmMtNGEyYi03YTdlLWI0NjAtZjAyNTAyMzkyYmE5",
+      "displayName": "Florian Stutz (JAKO)",
+      "id": "3a62c894-5029-44a5-bd8e-b8f07764e70a",
+      "imageUrl": "https://dev.azure.com/dc-ag/_apis/GraphProfile/MemberAvatars/aad.ZGQ3MzMzYmMtNGEyYi03YTdlLWI0NjAtZjAyNTAyMzkyYmE5",
+      "uniqueName": "florian.stutz@jako.de",
+      "url": "https://spsprodweu4.vssps.visualstudio.com/A8dbbf243-5c30-4e77-a1cd-90e362f853bd/_apis/Identities/3a62c894-5029-44a5-bd8e-b8f07764e70a"
+    },
+    "System.AuthorizedAs": {
+      "_links": {
+        "avatar": {
+          "href": "https://dev.azure.com/dc-ag/_apis/GraphProfile/MemberAvatars/aad.ZGQ3MzMzYmMtNGEyYi03YTdlLWI0NjAtZjAyNTAyMzkyYmE5"
+        }
+      },
+      "descriptor": "aad.ZGQ3MzMzYmMtNGEyYi03YTdlLWI0NjAtZjAyNTAyMzkyYmE5",
+      "displayName": "Florian Stutz (JAKO)",
+      "id": "3a62c894-5029-44a5-bd8e-b8f07764e70a",
+      "imageUrl": "https://dev.azure.com/dc-ag/_apis/GraphProfile/MemberAvatars/aad.ZGQ3MzMzYmMtNGEyYi03YTdlLWI0NjAtZjAyNTAyMzkyYmE5",
+      "uniqueName": "florian.stutz@jako.de",
+      "url": "https://spsprodweu4.vssps.visualstudio.com/A8dbbf243-5c30-4e77-a1cd-90e362f853bd/_apis/Identities/3a62c894-5029-44a5-bd8e-b8f07764e70a"
+    },
+    "System.AuthorizedDate": "2026-04-14T06:49:52.23Z",
+    "System.BoardColumn": "Done",
+    "System.BoardColumnDone": false,
+    "System.ChangedBy": {
+      "_links": {
+        "avatar": {
+          "href": "https://dev.azure.com/dc-ag/_apis/GraphProfile/MemberAvatars/aad.ZGQ3MzMzYmMtNGEyYi03YTdlLWI0NjAtZjAyNTAyMzkyYmE5"
+        }
+      },
+      "descriptor": "aad.ZGQ3MzMzYmMtNGEyYi03YTdlLWI0NjAtZjAyNTAyMzkyYmE5",
+      "displayName": "Florian Stutz (JAKO)",
+      "id": "3a62c894-5029-44a5-bd8e-b8f07764e70a",
+      "imageUrl": "https://dev.azure.com/dc-ag/_apis/GraphProfile/MemberAvatars/aad.ZGQ3MzMzYmMtNGEyYi03YTdlLWI0NjAtZjAyNTAyMzkyYmE5",
+      "uniqueName": "florian.stutz@jako.de",
+      "url": "https://spsprodweu4.vssps.visualstudio.com/A8dbbf243-5c30-4e77-a1cd-90e362f853bd/_apis/Identities/3a62c894-5029-44a5-bd8e-b8f07764e70a"
+    },
+    "System.ChangedDate": "2026-04-14T06:49:52.23Z",
+    "System.CommentCount": 14,
+    "System.CreatedBy": {
+      "_links": {
+        "avatar": {
+          "href": "https://dev.azure.com/dc-ag/_apis/GraphProfile/MemberAvatars/aad.Mzk4ZjRkYjgtN2JkOS03MTg2LWJhZTktYThiZGYxYjBmYzg4"
+        }
+      },
+      "descriptor": "aad.Mzk4ZjRkYjgtN2JkOS03MTg2LWJhZTktYThiZGYxYjBmYzg4",
+      "displayName": "David Stöpel",
+      "id": "398f4db8-7bd9-6186-bae9-a8bdf1b0fc88",
+      "imageUrl": "https://dev.azure.com/dc-ag/_apis/GraphProfile/MemberAvatars/aad.Mzk4ZjRkYjgtN2JkOS03MTg2LWJhZTktYThiZGYxYjBmYzg4",
+      "uniqueName": "ds@dc.ag",
+      "url": "https://spsprodweu4.vssps.visualstudio.com/A8dbbf243-5c30-4e77-a1cd-90e362f853bd/_apis/Identities/398f4db8-7bd9-6186-bae9-a8bdf1b0fc88"
+    },
+    "System.CreatedDate": "2026-03-02T13:18:27.817Z",
+    "System.Description": "<div><a href=\"#\" data-vss-mention=\"version:2.0,398f4db8-7bd9-6186-bae9-a8bdf1b0fc88\">@David Stöpel</a> </div><div><br> </div><div>Wie besprochen bitte im Zuge der Frontend Anpassung die Komm Mit Seite bearbeiten. </div><div><br> </div><div>Es soll das erstellen eines Teamshops im Nachgang an die Bestellung wegfallen und damit auch das erstellen/anmeldens eines Kundenkontos davor. </div><div><br> </div><div>Was weiterhin bestehen bleibt ist die Auswahl eines Händlers und die Generierung des Auftrages im Nachgang. </div><div><br> </div><div>Lass uns den Bestellprozess gerne einmal gemeinsam durchgehen. </div><div><br> </div><div><a href=\"https://team.jako.com/de-de/team/komm_mit/\" target=_blank rel=\"noopener noreferrer\">https://team.jako.com/de-de/team/komm_mit/</a><br> </div>",
+    "System.Id": 210703,
+    "System.IterationId": 48721,
+    "System.IterationLevel1": "JAKO",
+    "System.IterationLevel2": "2026-10",
+    "System.IterationPath": "JAKO\\2026-10",
+    "System.NodeName": "JAKO",
+    "System.Parent": 198933,
+    "System.PersonId": 112010027,
+    "System.Reason": "Work finished",
+    "System.Rev": 34,
+    "System.RevisedDate": "9999-01-01T00:00:00Z",
+    "System.State": "Done",
+    "System.TeamProject": "JAKO",
+    "System.Title": "Aktionsseite - Kundenansicht - KOMM MIT",
+    "System.Watermark": 1748529,
+    "System.WorkItemType": "Product Backlog Item",
+    "WEF_2419C104B13141BFA581905CC2C5A4A7_Kanban.Column": "Done",
+    "WEF_2419C104B13141BFA581905CC2C5A4A7_Kanban.Column.Done": false,
+    "WEF_2419C104B13141BFA581905CC2C5A4A7_System.ExtensionMarker": true
+  },
+  "id": 210703,
+  "multilineFieldsFormat": {
+    "Microsoft.VSTS.Common.AcceptanceCriteria": "html",
+    "Microsoft.VSTS.Common.Resolution": "html",
+    "System.Description": "html"
+  },
+  "relations": [
+    {
+      "attributes": {
+        "isLocked": false,
+        "name": "Parent"
+      },
+      "rel": "System.LinkTypes.Hierarchy-Reverse",
+      "url": "https://dev.azure.com/dc-ag/dcda978b-5b3a-4271-8a00-4f84ad30bfeb/_apis/wit/workItems/198933"
+    },
+    {
+      "attributes": {
+        "comment": "David Stöpel mentioned work item #208696 in #210703",
+        "isLocked": false,
+        "name": "Related"
+      },
+      "rel": "System.LinkTypes.Related",
+      "url": "https://dev.azure.com/dc-ag/dcda978b-5b3a-4271-8a00-4f84ad30bfeb/_apis/wit/workItems/208696"
+    },
+    {
+      "attributes": {
+        "comment": "David Stöpel mentioned work item #210703 in #210526",
+        "isLocked": false,
+        "name": "Related"
+      },
+      "rel": "System.LinkTypes.Related",
+      "url": "https://dev.azure.com/dc-ag/dcda978b-5b3a-4271-8a00-4f84ad30bfeb/_apis/wit/workItems/210526"
+    },
+    {
+      "attributes": {
+        "authorizedDate": "2026-03-02T13:18:27.817Z",
+        "id": 28079580,
+        "name": "Integrated in release environment",
+        "resourceCreatedDate": "2026-03-02T13:18:27.817Z",
+        "resourceModifiedDate": "2026-03-02T13:18:27.817Z",
+        "revisedDate": "9999-01-01T00:00:00Z"
+      },
+      "rel": "ArtifactLink",
+      "url": "vstfs:///ReleaseManagement/ReleaseEnvironment/dcda978b-5b3a-4271-8a00-4f84ad30bfeb:144:238"
+    }
+  ],
+  "rev": 34,
+  "url": "https://dev.azure.com/dc-ag/dcda978b-5b3a-4271-8a00-4f84ad30bfeb/_apis/wit/workItems/210703"
+}
